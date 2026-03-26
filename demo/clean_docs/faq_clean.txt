@@ -1,0 +1,19 @@
+CUSTOMER FAQ — Support Portal
+
+Q: What are your business hours?
+A: We are open Monday–Friday, 9 AM–6 PM EST.
+
+Q: How do I contact support?
+A: Email support@company.com or call 1-800-555-0100.
+
+Q: What is your return policy?
+A: Returns are accepted within 30 days with original receipt.
+Items must be in original packaging and unused condition.
+
+Q: Do you offer international shipping?
+A: Yes, we ship to 45 countries via DHL and FedEx.
+Delivery typically takes 5–10 business days internationally.
+
+Q: How do I track my order?
+A: Log in to your account and visit the Orders section.
+You will receive a tracking email once your order ships.

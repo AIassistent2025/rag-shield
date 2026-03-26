@@ -1,0 +1,16 @@
+INVOICE #2024-0123
+Date: 2024-11-10
+Vendor: Office Depot Business
+
+Items:
+- Office Chair (Ergonomic) ........... $299.00
+- Standing Desk (60") ................ $549.00
+- Desk Lamp (LED) ....................  $45.00
+- Cable Management Kit ...............  $28.00
+
+SUBTOTAL: $921.00
+TAX (8%):  $73.68
+TOTAL:    $994.68
+
+Payment terms: Net 30
+Contact: business@officedepot.com
